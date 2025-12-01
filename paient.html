@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patients</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-area">
+            <i class="fa fa-bars"></i>
+            <span class="logo-text">MediLab</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+            <li class="active"><a href="paient.html"><i class="fa fa-users"></i>Patients</a></li>
+            <li><a href="Add patient.html"><i class="fa fa-user-plus"></i>Add Patient</a></li>
+            <li><a href="doctors.html"><i class="fa fa-user-md"></i>Doctors</a></li>
+            <li><a href="pharmacy.html"><i class="fa fa-pills"></i>Pharmacy</a></li>
+            <li><a href="lab.html"><i class="fa fa-flask"></i>Lab</a></li>
+        </ul>
+    </aside>
+
+
+    <!-- MAIN SECTION -->
+    <main class="main">
+
+        <h1>Patients</h1>
+
+        <!-- SEARCH + BUTTON -->
+        <div class="top-actions">
+            <input type="text" class="search-box" placeholder="Search patient...">
+            <a href="add-patient.html" class="btn-add">
+                <i class="fa fa-plus"></i> Add Patient
+            </a>
+        </div>
+
+        <!-- TABLE -->
+        <div class="card">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th><th>Name</th><th>Phone</th><th>Age</th><th>Gender</th><th>Address</th><th>Status</th><th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td><td>Ali Mohamed</td><td>0756342234</td><td>34</td><td>Male</td><td>Mogadishu</td>
+                        <td><span class="badge accept">Active</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td><td>Amina Yusuf</td><td>0614543322</td><td>27</td><td>Female</td><td>Hargeisa</td>
+                        <td><span class="badge pending">Pending</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td><td>Mohamed Abdi</td><td>0785542331</td><td>45</td><td>Male</td><td>Kismaayo</td>
+                        <td><span class="badge reject">Inactive</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

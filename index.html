@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediLab Dashboard</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- =============== SIDEBAR =============== -->
+    <aside class="sidebar">
+        <div class="logo-area">
+            <i class="fa fa-bars"></i>
+            <span class="logo-text">Hodan Hospital</span>
+        </div>
+
+        <ul class="menu">
+            <li class="active"><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+            <li><a href="paient.html"><i class="fa fa-users"></i>Patients</a></li>
+            <li><a href="Add patient.html"><i class="fa fa-user-plus"></i>Add Patient</a></li>
+            <li><a href="doctors.html"><i class="fa fa-user-md"></i>Doctors</a></li>
+            <li><a href="pharmacy.html"><i class="fa fa-pills"></i>Pharmacy</a></li>
+            <li><a href="lab.html"><i class="fa fa-flask"></i>Lab</a></li>
+
+        </ul>
+    </aside>
+
+
+    <!-- =============== MAIN AREA =============== -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <!-- <span class="left-user">Madhusha</span> -->
+            <h2 class="page-title">Hodan Hospital</h2>
+            <!-- <span class="right-user">Prasad</span> -->
+        </header>
+
+
+        <!-- =============== STATS CARDS =============== -->
+        <section class="stats">
+            <div class="stat-card">
+                <i class="fa fa-users"></i>
+                <h3>Total Patients</h3>
+                <p>20</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa fa-user-md"></i>
+                <h3>Total Doctors</h3>
+                <p>20</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa fa-hospital"></i>
+                <h3>Total Wards</h3>
+                <p>20</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa fa-flask"></i>
+                <h3>Total Labs</h3>
+                <p>20</p>
+            </div>
+        </section>
+
+
+        <!-- =============== GRAPH + APPOINTMENTS GRID =============== -->
+        <section class="grid-2">
+
+           
+            <div class="card chart-card">
+    <h3>Patients (7 days)</h3>
+    <div class="chart">
+        <div class="bar" style="--height:50%" title="Mon: 50"></div>
+        <div class="bar" style="--height:70%" title="Tue: 70"></div>
+        <div class="bar" style="--height:40%" title="Wed: 40"></div>
+        <div class="bar" style="--height:60%" title="Thu: 60"></div>
+        <div class="bar" style="--height:90%" title="Fri: 90"></div>
+        <div class="bar" style="--height:30%" title="Sat: 30"></div>
+        <div class="bar" style="--height:80%" title="Sun: 80"></div>
+    </div>
+    <div class="chart-labels">
+        <span>Mon</span><span>Tue</span><span>Wed</span>
+        <span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+    </div>
+</div>
+
+
+            <!-- APPOINTMENTS -->
+            <div class="card">
+                <h3>Appointments</h3>
+
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Aamino cabdi</td>
+                            <td>10.01.2023</td>
+                            <td><span class="badge pending">Pending</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Deeqo</td>
+                            <td>10.01.2023</td>
+                            <td><span class="badge accept">Accepted</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Axmed</td>
+                            <td>04.12.2023</td>
+                            <td><span class="badge reject">Rejected</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============== RECENT DOCTORS =============== -->
+        <section class="card">
+            <h3>Recent Doctors</h3>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th><th>Name</th><th>Mobile</th><th>Address</th><th>Charge</th><th>Education</th><th>DOB</th><th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td><td>Drs Maaido</td><td>0785533211</td><td>canada</td><td>2500</td><td>MBBS</td><td>1954</td><td><span class="badge accept">Online</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td><td>Dr Abulahi</td><td>0774238599</td><td>Muqdisho</td><td>2500</td><td>PhD</td><td>1978</td><td><span class="badge reject">Offline</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- =============== OUT OF STOCK =============== -->
+        <section class="card">
+            <h3>Out Of Stock</h3>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>drug name</th>
+                        <th>expire date</th>
+                        <th>Manufacture</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td><td>Vitamin C</td><td>2025-04-13</td><td>2021-12-13</td><td>1500</td><td>150</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td><td>Paracetamol</td><td>2025-05-13</td><td>2022-06-04</td><td>4500</td><td>225</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

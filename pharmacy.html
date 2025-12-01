@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pharmacy</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-area">
+            <i class="fa fa-bars"></i>
+            <span class="logo-text">MediLab</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+            <li><a href="paient.html"><i class="fa fa-users"></i>Patients</a></li>
+            <li><a href="Add patient.html"><i class="fa fa-user-plus"></i>Add Patient</a></li>
+            <li><a href="doctors.html"><i class="fa fa-user-md"></i>Doctors</a></li>
+            <li class="active"><a href="pharmacy.html"><i class="fa fa-pills"></i>Pharmacy</a></li>
+            <li><a href="lab.html"><i class="fa fa-flask"></i>Lab</a></li>
+        </ul>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <h1>Pharmacy</h1>
+
+        <!-- TOP ACTIONS -->
+        <div class="top-actions">
+            <input type="text" class="search-box" placeholder="Search medicine...">
+
+            <a href="#" class="btn-add">
+                <i class="fa fa-plus"></i> Add Medicine
+            </a>
+        </div>
+
+        <!-- MEDICINE TABLE -->
+        <div class="card">
+            <h3>Available Medicines</h3>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Drug Name</th>
+                        <th>Expire Date</th>
+                        <th>Manufacture</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Vitamin C</td>
+                        <td>2025-04-13</td>
+                        <td>2021-12-13</td>
+                        <td>$15</td>
+                        <td>150</td>
+                        <td><span class="badge accept">Available</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Amoxicillin</td>
+                        <td>2025-07-20</td>
+                        <td>2023-02-11</td>
+                        <td>$40</td>
+                        <td>500</td>
+                        <td><span class="badge accept">Available</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Paracetamol</td>
+                        <td>2025-03-15</td>
+                        <td>2022-09-07</td>
+                        <td>$10</td>
+                        <td>0</td>
+                        <td><span class="badge reject">Out of Stock</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

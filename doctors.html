@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctors</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-area">
+            <i class="fa fa-bars"></i>
+            <span class="logo-text">MediLab</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+            <li><a href="paient.html"><i class="fa fa-users"></i>Patients</a></li>
+            <li><a href="Add patient.html"><i class="fa fa-user-plus"></i>Add Patient</a></li>
+            <li class="active"><a href="doctors.html"><i class="fa fa-user-md"></i>Doctors</a></li>
+            <li><a href="pharmacy.html"><i class="fa fa-pills"></i>Pharmacy</a></li>
+            <li><a href="lab.html"><i class="fa fa-flask"></i>Lab</a></li>
+        </ul>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <h1>Doctors</h1>
+
+        <!-- TOP ACTIONS -->
+        <div class="top-actions">
+            <input type="text" class="search-box" placeholder="Search doctor...">
+
+            <a href="#" class="btn-add">
+                <i class="fa fa-plus"></i> Add Doctor
+            </a>
+        </div>
+
+        <!-- TABLE OF DOCTORS -->
+        <div class="card">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Mobile</th>
+                        <th>Address</th>
+                        <th>Charge</th>
+                        <th>Education</th>
+                        <th>DOB</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Dr. sacad</td>
+                        <td>061876533</td>
+                        <td>burco</td>
+                        <td>$2500</td>
+                        <td>MBBS</td>
+                        <td>1954</td>
+                        <td><span class="badge accept">Online</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Dr. Abdimalik</td>
+                        <td>0774238599</td>
+                        <td>kenya</td>
+                        <td>$2500</td>
+                        <td>PhD</td>
+                        <td>1978</td>
+                        <td><span class="badge reject">Offline</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Dr. Aisha</td>
+                        <td>0757785543</td>
+                        <td>Mogadishu</td>
+                        <td>$3000</td>
+                        <td>MD</td>
+                        <td>1986</td>
+                        <td><span class="badge pending">Busy</span></td>
+                        <td><button class="btn-view">View</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

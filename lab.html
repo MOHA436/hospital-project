@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab</title>
+    <link rel="stylesheet" href="sytle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo-area">
+            <i class="fa fa-bars"></i>
+            <span class="logo-text">MediLab</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i>Dashboard</a></li>
+            <li><a href="paient.html"><i class="fa fa-users"></i>Patients</a></li>
+            <li><a href="Add patient.html"><i class="fa fa-user-plus"></i>Add Patient</a></li>
+            <li><a href="doctors.html"><i class="fa fa-user-md"></i>Doctors</a></li>
+            <li><a href="pharmacy.html"><i class="fa fa-pills"></i>Pharmacy</a></li>
+            <li class="active"><a href="lab.html"><i class="fa fa-flask"></i>Lab</a></li>
+        </ul>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <h1>Lab Tests</h1>
+
+        <!-- TOP ACTIONS -->
+        <div class="top-actions">
+            <input type="text" class="search-box" placeholder="Search test...">
+
+            <a href="#" class="btn-add">
+                <i class="fa fa-plus"></i> Add Test
+            </a>
+        </div>
+
+        <!-- LAB TEST TABLE -->
+        <div class="card">
+            <h3>Recent Lab Tests</h3>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Patient Name</th>
+                        <th>Test Type</th>
+                        <th>Date</th>
+                        <th>Result</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ali Mohamed</td>
+                        <td>Blood Test</td>
+                        <td>2025-01-12</td>
+                        <td>Normal</td>
+                        <td><span class="badge accept">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Amina Yusuf</td>
+                        <td>Covid Test</td>
+                        <td>2025-01-10</td>
+                        <td>Negative</td>
+                        <td><span class="badge accept">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Mohamed Abdi</td>
+                        <td>X-Ray</td>
+                        <td>2025-01-08</td>
+                        <td>-</td>
+                        <td><span class="badge pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>xaawo</td>
+                        <td>X-Ray</td>
+                        <td>2021-01-08</td>
+                        <td>-</td>
+                        <td><span class="badge pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>geedi farax</td>
+                        <td>X-Ray</td>
+                        <td>2023-01-08</td>
+                        <td>-</td>
+                        <td><span class="badge pending">Pending</span></td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
